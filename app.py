@@ -3,7 +3,7 @@ import google.generativeai as genai
 from PIL import Image
 
 # API Configuration
-genai.configure(api_key="AIzaSyDsb_eOTIafCCpcs2kl-4fWGabPidfeZww")
+genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
 model = genai.GenerativeModel("gemini-2.5-flash")
 
 # Page config
