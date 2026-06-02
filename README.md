@@ -61,9 +61,6 @@ streamlit run app.py
 ## ⚠ Disclaimer
 This app is for **educational purposes only**. AI-generated descriptions are **not a substitute** for professional medical diagnosis. Always consult a qualified doctor for proper medical advice.
 
-## 👩‍💻 Built By
-**Sailaja** — Healthcare AI Project  
-Built with ❤ using Python, Streamlit and Google Gemini AI
-```
+
 
 
